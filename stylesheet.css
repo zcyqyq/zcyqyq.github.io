@@ -64,7 +64,7 @@
 }
 
 a {
-  color: #4ba527;
+  color: #3f8f20;
   text-decoration: none;
 }
 
@@ -139,4 +139,19 @@ span.highlight {
     padding: 20px;
     display: inline-block;
     border-radius: 10px;
+}
+
+.news-list {
+  margin: 12px 0 0 0;
+  padding-left: 20px;
+}
+
+.news-list li {
+  padding: 3px 0;
+  line-height: 1.45;
+}
+
+.news-highlight,
+.prof-link {
+  color: #3f8f20;
 }
