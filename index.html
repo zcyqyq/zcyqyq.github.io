@@ -42,7 +42,7 @@
                 </p>
               </td>
               <td style="padding:2.5%;width:37%;max-width:37%">
-                <a href="images/caiyi.jpg"><img style="width:100%;max-width:100%;object-fit: cover; " alt="profile photo" src="images/caiyi.jpg" class="hoverZoomLink"></a>
+                <a href="images/celia.jpg"><img style="width:100%;max-width:100%;object-fit: cover; " alt="profile photo" src="images/celia.jpg" class="hoverZoomLink"></a>
               </td>
             </tr>
           </tbody></table>
@@ -88,14 +88,7 @@ margin-right:auto;margin-left:auto;margin-top:20px;margin-bottom:20px;">
               <td style="padding:16px;width:100%;vertical-align:middle">
                 <h2>Research</h2>
                 <p>
-                   My research focuses on foundation models for robotics. I am   
-  particularly interested in how large-scale training can endow
-  robots with strong generalization and the ability to handle   
-  complex tasks. More concretely, my interests include
-  leveraging pretrained models to help robots better understand 
-  the physical world, improving the data efficiency of imitation
-   learning under limited demonstrations, and enabling          
-  closed-loop control through environment interaction.
+                  I am particularly interested in leveraging multimodal foundation models (vision, language, and touch) and agentic approaches to enable dexterous and long-horizon manipulation. Specifically, my research focuses on how learned models at different levels of abstraction can work together and learn from one another through physical interaction. My goal is to build robotic systems that can generalize to new tasks, act robustly under distribution shifts, and efficiently improve from their own experience.
                 </p>
               </td>
             </tr>
@@ -103,6 +96,29 @@ margin-right:auto;margin-left:auto;margin-top:20px;margin-bottom:20px;">
           <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
  <!--         Publication    --->
+    <tr bgcolor=#f2fff2>
+      <td style="padding:16px;width:40%;vertical-align:middle;text-align:center">
+        <img src="images/atomic-policy.jpg" alt="Atomic Policy robot manipulation demonstration" style="width:100%;display:block;margin:auto">
+      </td>
+      <td style="padding:8px;width:60%;vertical-align:middle">
+        <span class="papertitle">Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning</span>
+        <br>
+        <p></p>
+          Kaidi Zhang*, Pengyuan Guo*, Zhengtong Xu*, <strong>Caiyi Zhang</strong>,
+          Huayi Gou, Guanlin Huang, Aaron Lim, Anas Rafei, Yu She
+        <br>
+        Under Review, CVPR 2027
+        <br>
+        <a href="https://aaronzkd.github.io/atomic-policy/">Website</a>
+        /
+        <a href="https://arxiv.org/abs/2611.32813">Paper</a>
+        <p></p>
+        <p>
+          Composing learned manipulation skills through grounded steering and execution feedback for long-horizon robot tasks.
+        </p>
+      </td>
+    </tr>
+
     <tr bgcolor=#f2fff2>
       <td style="padding:16px;width:40%;vertical-align:middle;text-align:center">
         <img src="images/vcil-teaser.png" alt="VCIL corrects policy deviations toward expert demonstration trajectories" style="width:100%;display:block;margin:auto">
@@ -114,7 +130,9 @@ margin-right:auto;margin-left:auto;margin-top:20px;margin-bottom:20px;">
           <strong>Caiyi Zhang</strong>, Junyi Sam Xiang, Yi Ru Wang, Yunchu Zhang,
           Sidharth Talia, Siddhartha Srinivasa
         <br>
-        <strong>LfC @ CoRL 2026</strong>
+        <strong>Lightning talk, LfC @ CoRL 2026</strong>
+        <br>
+        Under Review, ICRA 2027
         <br>
         <span>Release soon</span>
         <p>
@@ -128,12 +146,10 @@ margin-right:auto;margin-left:auto;margin-top:20px;margin-bottom:20px;">
         <img src='images/lvp.png' style="width:100%;display:block;margin:auto">
       </td>
       <td style="padding:8px;width:60%;vertical-align:middle">
-        <a href="https://www.boyuan.space/large-video-planner/">
-          <span class="papertitle">Large Video Planner Enables Generalizable Robot Control</span>
-          <a href="https://github.com/buoyancy99/large-video-planner">
+        <span class="papertitle">Large Video Planner Enables Generalizable Robot Control</span>
+        <a href="https://github.com/buoyancy99/large-video-planner">
           <img src="https://img.shields.io/github/stars/buoyancy99/large-video-planner?style=social" 
           style="position: relative; top: 3px;" />
-        </a>
         </a>
         <br>
         <p></p>
@@ -145,7 +161,7 @@ margin-right:auto;margin-left:auto;margin-top:20px;margin-bottom:20px;">
         <br>
         <a href="https://www.boyuan.space/large-video-planner/">Website</a>
         /
-        <a href="https://arxiv.org/abs/2512.15840">ArXiv</a>
+        <a href="https://arxiv.org/abs/2512.15840">Paper</a>
         /
         <a href="https://huggingface.co/spaces/KempnerInstituteAI/LVP">HuggingFace</a>
         <p></p>
@@ -156,9 +172,62 @@ margin-right:auto;margin-left:auto;margin-top:20px;margin-bottom:20px;">
     </tr>
 
 
+          </tbody></table>
+
+ <!--         Projects    --->
+
+
+           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <h2>Selected Projects</h2>
+              </td>
+            </tr>
+          </tbody></table>
+          <!--
+          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:16px;width:30%;vertical-align:middle">
+                <video style="width:100%;" muted autoplay loop>
+                  <source src="images/dex_demo.mp4" type="video/mp4">
+                </video>
+              </td>
+              <td style="padding:8px;width:70%;vertical-align:middle">
+                <span class="papertitle">Leap Hand VLA in Simulation</span>
+                <p></p>
+                Rebuilt the DexGraspNet data collection pipeline in isaaclab to generate large-scale training data for dexterous hand manipulation. The pipeline supports VLA training across multiple model families including SmolVLA, OpenVLA, and the Pi series.
+              </td>
+            </tr>
+          </tbody></table> -->
+
+          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <!-- <td style="padding:16px;width:30%;vertical-align:middle">
+                <video style="width:100%;" muted autoplay loop>
+                  <source src="images/dex_demo.mp4" type="video/mp4">
+                </video>
+              </td> -->
+              <td style="padding:16px;width:30%;vertical-align:middle;text-align:center">
+                <img src='images/roboverse.png' style="width:100%;display:block;margin:auto">
+              </td>
+              <td style="padding:8px;width:70%;vertical-align:middle">
+                <a href="https://github.com/RoboVerseOrg/RoboVerse">
+                   <span class="papertitle">RoboVerse</span>
+                <a href="https://github.com/RoboVerseOrg/RoboVerse">
+                    <img src="https://img.shields.io/github/stars/RoboVerseOrg/RoboVerse?style=social" style="position: relative; top: 3px;left: 3px" />
+                  </a>
+                <p></p>
+                A unified simulation and benchmarking framework for robot learning, enabling scalable data generation, cross-simulator interoperability, and consistent evaluation to advance imitation learning, reinforcement learning, and sim-to-real transfer.
+             </td>
+            </tr>
+          </tbody></table>
+
+
+
+
+
 <!--         Experience    --->
 
-          </tbody></table>
            <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <tr>
               <td style="padding:16px;width:100%;vertical-align:middle">
@@ -237,57 +306,6 @@ margin-right:auto;margin-left:auto;margin-top:20px;margin-bottom:20px;">
             </tbody>
           </table>
     
-
- <!--         Projects    --->
-
-          
-           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td style="padding:16px;width:100%;vertical-align:middle">
-                <h2>Selected Projects</h2>
-              </td>
-            </tr>
-          <!-- </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td style="padding:16px;width:30%;vertical-align:middle">
-                <video style="width:100%;" muted autoplay loop>
-                  <source src="images/dex_demo.mp4" type="video/mp4">
-                </video>
-              </td>
-              <td style="padding:8px;width:70%;vertical-align:middle">
-                <span class="papertitle">Leap Hand VLA in Simulation</span>
-                <p></p>
-                Rebuilt the DexGraspNet data collection pipeline in isaaclab to generate large-scale training data for dexterous hand manipulation. The pipeline supports VLA training across multiple model families including SmolVLA, OpenVLA, and the Pi series.
-              </td>
-            </tr>
-          </tbody></table> -->
-          
-          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <!-- <td style="padding:16px;width:30%;vertical-align:middle">
-                <video style="width:100%;" muted autoplay loop>
-                  <source src="images/dex_demo.mp4" type="video/mp4">
-                </video>
-              </td> -->
-              <td style="padding:16px;width:30%;vertical-align:middle;text-align:center">
-                <img src='images/roboverse.png' style="width:100%;display:block;margin:auto">
-              </td>
-              <td style="padding:8px;width:70%;vertical-align:middle">
-                <a href="https://github.com/RoboVerseOrg/RoboVerse">
-                   <span class="papertitle">RoboVerse</span>       
-                <a href="https://github.com/RoboVerseOrg/RoboVerse">
-                    <img src="https://img.shields.io/github/stars/RoboVerseOrg/RoboVerse?style=social" style="position: relative; top: 3px;left: 3px" />
-                  </a>
-                <p></p>
-                A unified simulation and benchmarking framework for robot learning, enabling scalable data generation, cross-simulator interoperability, and consistent evaluation to advance imitation learning, reinforcement learning, and sim-to-real transfer.
-             </td>   
-            </tr>     
-          </tbody></table>
-
-      
-
-
 
  <!--         Honors & Service    --->
          
